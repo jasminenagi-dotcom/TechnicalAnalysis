@@ -21,9 +21,9 @@ AAPL, MSFT and GOOGL are example symbols for learning, not recommendations. The 
 - portfolio.txt — symbols, one per line
 - 01_stock_functions.R — loading and statistics utilities
 - 02_run_analysis.R — execution, console display, CSV exports, charts and numerical checks
-- outputs/ — created when the script runs
-- Word report — setup and actual screenshot evidence to be completed by the student
+- outputs/ — contains the three exported stock datasets, three charts and combined statistics from the completed local RStudio run
+- Jasmeen_Gill_BDA400_A02.docx — final report with setup, screenshot evidence, results and repository link
 
-The scripts were drafted with ChatGPT (GPT-6.2, December 29, 2026) and reviewed for structure, but were not executed in R in the assistant environment. No stock prices or output values were invented. Verify the actual results on your local PC.
+The scripts were drafted with ChatGPT (GPT-6.2, December 29, 2026) and reviewed for structure, but were not executed in R in the assistant environment. No stock prices or output values were invented. The scripts were executed locally by the student in RStudio. All three automated comparison checks passed; the original generated output files are included. Independent comparison with the external source prices has not been confirmed.
 
 References: [quantmod getSymbols](https://search.r-project.org/CRAN/refmans/quantmod/help/getSymbols.html); [TTR reference](https://cran.r-project.org/web/packages/TTR/TTR.pdf); [Yahoo Finance historical prices](https://finance.yahoo.com/quote/AAPL/history/).
